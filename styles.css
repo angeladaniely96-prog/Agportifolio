@@ -1,0 +1,253 @@
+/* ========================= */
+/* CORES DO TEMA            */
+/* ========================= */
+:root {
+    --roxo: #6a0dad;
+    --roxo-escuro: #4d067a;
+    --laranja: #ff7b00;
+    --laranja-claro: #ff9d40;
+    --texto: #222;
+    --bg-claro: #f8f1ff;
+}
+
+/* ========================= */
+/* CONFIG GLOBAL */
+/* ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-claro);
+    color: var(--texto);
+    padding-top: 110px; /* espaço para o header */
+}
+
+/* ========================= */
+/* HEADER MODERNO */
+/* ========================= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.7);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 12px 40px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--roxo-escuro);
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: var(--laranja);
+    transform: translateY(-3px);
+}
+
+/* ========================= */
+/* HERO COLORIDO MODERNO */
+/* ========================= */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: linear-gradient(135deg, var(--roxo) 40%, var(--laranja) 100%);
+    color: white;
+    padding: 40px;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-text span {
+    color: #fff;
+    text-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: white;
+    color: var(--roxo);
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background: var(--laranja);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/* SEÇÕES COM TÍTULOS */
+/* ========================= */
+section {
+    padding: 70px 40px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 34px;
+    color: var(--roxo);
+    margin-bottom: 20px;
+}
+
+/* ========================= */
+/* SOBRE */
+/* ========================= */
+.sobre p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* ========================= */
+/* SERVIÇOS */
+/* ========================= */
+.servicos-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    width: 300px;
+    border-left: 7px solid var(--laranja);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: var(--roxo);
+    margin-bottom: 10px;
+}
+
+/* ========================= */
+/* PORTFÓLIO */
+/* ========================= */
+.grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.item img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    transition: .3s;
+}
+
+.item img:hover {
+    transform: scale(1.08);
+}
+
+/* ========================= */
+/* CONTATO */
+/* ========================= */
+.contato {
+    text-align: center;
+}
+
+.contato p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* ========================= */
+/* RODAPÉ */
+/* ========================= */
+footer {
+    background: var(--roxo);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 600;
+}
+
+/* ========================= */
+/* RESPONSIVIDADE */
+/* ========================= */
+@media (max-width: 768px) {
+    .menu {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero-text h2 {
+        font-size: 34px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .item img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
